@@ -25,13 +25,20 @@ Consider this my public engineering playground — a place to build, experiment,
 
 ## 🛠️ Technologies
 
-**Languages:** Python, Java, JavaScript, CSS, HTML
+**Programming & Web Development:** Python, Java, JavaScript, SQL, HTML, CSS
 
-**Cloud & Infrastructure:** AWS, Linux, Docker, Ansible
+**Cloud & Infrastructure:** AWS, EC2, ECS, Lambda, Linux, Docker, Ansible
 
-**Observability:** Splunk Enterprise, Grafana, New Relic, CloudWatch
+**Observability & Data Pipelines:** Splunk Enterprise, Grafana, New Relic, CloudWatch, Prometheus, Cribl Stream
 
-**Tools & Integration:** Git, GitLab, REST APIs, ServiceNow, Jira, Confluence
+**Security & Access Management:** IAM, Active Directory, CyberArk, Vulnerability Management
+
+**Tools & Integration:** Git, GitLab, GitHub, REST APIs, ServiceNow, Jira, Confluence, Postman
+
+**Databases:** SQLite, IBM DB2, Microsoft SQL Server
+
+**Currently Exploring:** Kubernetes, Linux Kernel Internals, Cloud-Native Architecture, Detection Engineering
+
 
 ## 🎓 Certifications & Continuous Learning
 
