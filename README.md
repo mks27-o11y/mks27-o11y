@@ -40,12 +40,12 @@ Consider this my public engineering playground — a place to build, experiment,
 **Currently Exploring:** Kubernetes, Linux Kernel Internals, Cloud-Native Architecture, Detection Engineering
 
 
+
 ## 🎓 Certifications & Continuous Learning
 
 - CISSP — Certified Information Systems Security Professional
 - Certified Kubernetes Administrator (CKA) — In progress
 
-Currently expanding my hands-on knowledge of Kubernetes, Linux internals, cloud-native architecture and cybersecurity engineering.
 
 ## 🚀 What I'm Building
 
