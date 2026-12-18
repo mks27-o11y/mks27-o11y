@@ -37,7 +37,7 @@ Consider this my public engineering playground — a place to build, experiment,
 
 **Databases:** SQLite, IBM DB2, Microsoft SQL Server
 
-**Currently Exploring:** Kubernetes, Linux Kernel Internals, Detection Engineering
+**Currently Expanding:** Hands-on experience with Kubernetes, Linux kernel internals, cloud-native architecture patterns, Infrastructure as Code, and cybersecurity engineering
 
 
 
