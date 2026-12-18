@@ -6,6 +6,12 @@ I'm a technology professional with over 20 years of experience spanning software
 
 I enjoy understanding how things work, solving complex technical problems and finding better ways to build, operate and secure technology.
 
+### New Profile. Not a New Engineer.
+
+My GitHub account may be young, but my engineering experience spans over two decades. Having spent many years working with GitLab in an enterprise environment, I never had a need for a personal GitHub account until now.
+
+Consider this my public engineering playground — a place to build, experiment, troubleshoot, document and never stop learning.
+
 ## 🔧 Areas of Expertise
 
 - Infrastructure Engineering & Architecture
